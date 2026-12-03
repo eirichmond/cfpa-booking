@@ -9,7 +9,7 @@
 	$invoice_status = get_post_meta($post_id, 'inv_status', true);
 
 	// festival information sent with every order confirmation, paid or on account
-	$festival_information = 'Please note that this year, all music tracks for Dance classes must be uploaded to the website between 1st December and 1st April. The timetable of classes will be published on the Festival website on 1st March. Headteacher approval will be required for all under 16 year olds who attend the Festival during the school day. See website for more details.';
+	$festival_information = 'Please note that all music tracks for Dance classes must be uploaded to the website between 1st December and 1st April. The timetable of classes will be published on the Festival website on 1st March. Headteacher approval will be required for all under 16 year olds who attend the Festival during the school day. See website for more details.';
 
 	$invoice_message = array(
 		'paid' => 'Your payment was completed successfully. ' . $festival_information . ' Below are the details of your order:',
@@ -22,7 +22,7 @@
 	$admin_email = get_bloginfo('admin_email');
 
 	// Email admin
-	$email_to = array($admin_email, $user_data->user_email, 'duncanhooper@msn.com');
+	$email_to = array($admin_email, $user_data->user_email, 'treasurer@cfpa.org.uk');
 	$admin_subject = get_bloginfo('name');
 
 	$admin_body = '
